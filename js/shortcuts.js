@@ -33,7 +33,7 @@
   document.addEventListener('keydown', (event) => {
     if (event.defaultPrevented || event.isComposing || event.ctrlKey || event.metaKey || event.altKey) return;
     if (event.target.closest?.('input, textarea, select, [contenteditable]:not([contenteditable="false"])')) return;
-    if (document.querySelector('#lightbox.open')) return;
+    if (document.querySelector('#lightbox.open, dialog[open]')) return;
 
     const key = event.key.toLowerCase();
     if (key === 'd') {

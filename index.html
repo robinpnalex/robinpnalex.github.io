@@ -107,6 +107,7 @@
     }
 
     .site-header button,
+    .hippo-trigger,
     .welcome-mat,
     [data-copy-email] {
       border: 0;
@@ -118,6 +119,52 @@
     #robin-logo img { display: block; width: clamp(32px, 4vw, 52px); }
     body.dark #robin-logo img,
     body.dark .home-batman { filter: invert(1); }
+
+    .hippo-trigger {
+      position: fixed;
+      z-index: 1;
+      right: clamp(20px, 4vw, 64px);
+      bottom: 36px;
+      min-height: 44px;
+      display: grid;
+      align-items: center;
+      mix-blend-mode: multiply;
+    }
+
+    /* Show just the face in the first panel of the original scan. */
+    .hippo-face {
+      display: block;
+      width: clamp(46px, 4.5vw, 58px);
+      aspect-ratio: 104 / 77;
+      background: url("images/home/hippo.jpg") 11.5% 15.6% / 769.23% auto no-repeat;
+      filter: grayscale(1) contrast(1.6);
+    }
+
+    body.dark .hippo-trigger { filter: invert(1); mix-blend-mode: screen; }
+    .hippo-trigger:is(:hover, :focus-visible) .hippo-face { transform: rotate(8deg); }
+
+    body:has(#comic[open]) { overflow: hidden; }
+    #comic {
+      margin: auto;
+      border: 0;
+      background: transparent;
+      color: white;
+      max-width: 96vw;
+      max-height: 96dvh;
+    }
+    #comic::backdrop { background: rgb(0 0 0 / 84%); }
+    #comic button { display: block; background: none; border: none; color: inherit; cursor: pointer; }
+    #comic .comic-close { margin-left: auto; width: 44px; height: 44px; font-size: 28px; }
+    .comic-scroll {
+      width: min(96vw, 1100px, calc((96dvh - 44px) * 1.3557));
+      max-height: calc(96dvh - 44px);
+      overflow: auto;
+      overscroll-behavior: contain;
+    }
+    #comic .comic-page { width: 100%; cursor: zoom-in; }
+    #comic .comic-page[aria-pressed="true"] { width: max(200%, 850px); cursor: zoom-out; }
+    .comic-page img { display: block; width: 100%; height: auto; }
+    .comic-page:focus-visible { outline: 3px solid #586daf; outline-offset: -3px; }
 
     #home {
       align-items: start;
@@ -319,10 +366,35 @@
         <p class="email-status" role="status" hidden></p>
       </div>
     </div>
-
   </div>
 
+  <button class="hippo-trigger" type="button" aria-label="Read Hippo the Hippo" aria-haspopup="dialog" aria-controls="comic" title="Hippo the Hippo">
+    <span class="hippo-face"></span>
+  </button>
+
+  <dialog id="comic" aria-label="Hippo the Hippo">
+    <button class="comic-close" type="button" aria-label="Close comic" autofocus>×</button>
+    <div class="comic-scroll">
+      <button class="comic-page" type="button" aria-label="Zoom comic" aria-pressed="false">
+        <img src="images/home/hippo.jpg" width="2302" height="1698"
+          alt="This is Hippo the Hippo. Hippo hates when other hippos dance and shouts, ‘Stop dancing!’ One day Hippo dances, thinking, ‘I love dancing.’ Three hippos catch him. ‘You’re such a hippo-crite!’">
+      </button>
+    </div>
+  </dialog>
+
   <script>
+    const comic = document.getElementById('comic');
+    const comicPage = comic.querySelector('.comic-page');
+    document.querySelector('.hippo-trigger').addEventListener('click', () => comic.showModal());
+    comic.querySelector('.comic-close').addEventListener('click', () => comic.close());
+    comic.addEventListener('click', event => {
+      if (event.target === comic) comic.close();
+    });
+    comic.addEventListener('close', () => comicPage.setAttribute('aria-pressed', 'false'));
+    comicPage.addEventListener('click', () => {
+      comicPage.setAttribute('aria-pressed', comicPage.getAttribute('aria-pressed') !== 'true');
+    });
+
     const intro = document.getElementById('intro');
     const home = document.getElementById('home');
     const menu = document.getElementById('menu');
