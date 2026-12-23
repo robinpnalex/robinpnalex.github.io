@@ -13,10 +13,10 @@
     body.dark #robin-logo { filter: invert(1); }
 
     #robin-logo {
-      position: fixed;
-      top: clamp(10px, 1vw, 18px);
-      left: clamp(10px, 1vw, 18px);
-      height: clamp(30px, 3vw, 52px);
+      position: absolute;
+      top: clamp(20px, 3vw, 44px);
+      left: clamp(20px, 4vw, 64px);
+      width: clamp(32px, 4vw, 52px);
       cursor: pointer;
       z-index: 10;
     }
@@ -57,7 +57,7 @@
   </style>
 </head>
 <body class="dark">
-  <img id="robin-logo" src="images/robin.svg" alt="back" onclick="window.location.href='index.html'" />
+  <img id="robin-logo" width="52" src="images/robin.svg" alt="back" onclick="window.location.href='index.html'" />
 
   <div id="list">
     <a href="blogs/looking-inside-a-text-to-image-prompt-generator.html">
