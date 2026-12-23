@@ -5,7 +5,7 @@
   const links = {
     g: { id: 'github', href: 'https://github.com/robinpnalex', newTab: true },
     b: { id: 'blogs', href: 'blogs.html' },
-    n: { id: 'notes', href: 'notes.html' },
+    n: { id: 'notes', href: 'notes/' },
     p: { id: 'projects', href: 'index.html#menu' },
   };
 

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>robin’s notes</title>
+      <link>https://robinpnalex.github.io/notes</link>
+      <description>Last 10 notes on robin’s notes</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>developmental interpretability reading list</title>
+    <link>https://robinpnalex.github.io/notes/developmental-interpretability-reading-list</link>
+    <guid>https://robinpnalex.github.io/notes/developmental-interpretability-reading-list</guid>
+    <description><![CDATA[  The Local Learning Coefficient, Lau et al. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 14:43:11 GMT</pubDate>
+  </item><item>
+    <title>grokking</title>
+    <link>https://robinpnalex.github.io/notes/grokking</link>
+    <guid>https://robinpnalex.github.io/notes/grokking</guid>
+    <description><![CDATA[  NOTE: one important thing is to find out if grokking happens while taining all models- as in is it a general phenomena? not general it shows up mostly in algortihmic tasks like modular arithmetic also when you keep training it on the same dataset even after it has reached100 percent training accura... ]]></description>
+    <pubDate>Wed, 23 Dec 2026 14:43:11 GMT</pubDate>
+  </item><item>
+    <title>notes</title>
+    <link>https://robinpnalex.github.io/notes/</link>
+    <guid>https://robinpnalex.github.io/notes/</guid>
+    <description><![CDATA[ mostly just nonsense soup weekly paper review Diffusion Policy AnyLift The Effects of Reward Misspecification Zero-shot CT Super-Resolution interpretability and safety Interpretability SAE natural language autoencoder AuditBench safety monitors Jailbreaking local learning coefficient developmental i... ]]></description>
+    <pubDate>Wed, 23 Dec 2026 14:43:11 GMT</pubDate>
+  </item><item>
+    <title>KL divergence</title>
+    <link>https://robinpnalex.github.io/notes/kl-divergence</link>
+    <guid>https://robinpnalex.github.io/notes/kl-divergence</guid>
+    <description><![CDATA[ kl divergence is the loss or extra bits required when you use one probabiliity distribution to approximate a true distribution. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 14:43:11 GMT</pubDate>
+  </item><item>
+    <title>local learning coefficient</title>
+    <link>https://robinpnalex.github.io/notes/local-learning-coefficient</link>
+    <guid>https://robinpnalex.github.io/notes/local-learning-coefficient</guid>
+    <description><![CDATA[  okay loss landscape exists- very complex - good solutions are not just points they can be valleys and lots of nearby weight values can be optimal - some valleys are narrow as in small change in weights can cause loss to shoot up while some are wide and more forgiving LLC measures how much room is t... ]]></description>
+    <pubDate>Wed, 23 Dec 2026 14:43:11 GMT</pubDate>
+  </item><item>
+    <title>neuron configurations and ablations</title>
+    <link>https://robinpnalex.github.io/notes/neuron-configurations</link>
+    <guid>https://robinpnalex.github.io/notes/neuron-configurations</guid>
+    <description><![CDATA[  how do we decide what is the best configuration for neurons do we run ablations to decide or is there some formula so abrstract keep occurign as you keep moving through the layers, firs few laers will be focussed on the details, nect few layers will be higher order detilas until in the last layer y... ]]></description>
+    <pubDate>Wed, 23 Dec 2026 14:43:11 GMT</pubDate>
+  </item><item>
+    <title>RLVR vs supervised learning</title>
+    <link>https://robinpnalex.github.io/notes/rlvr-vs-supervised-learning</link>
+    <guid>https://robinpnalex.github.io/notes/rlvr-vs-supervised-learning</guid>
+    <description><![CDATA[  what is the difference between rlvr and supervised learning? the difference is not noiceale on like simple multiplication lime 7x6 and all but say we give it a math problem that requires 20 lines of reasoning to solve when we use supevised learning we need an answer that is exactly the same or very... ]]></description>
+    <pubDate>Wed, 23 Dec 2026 14:43:11 GMT</pubDate>
+  </item><item>
+    <title>robotics hype</title>
+    <link>https://robinpnalex.github.io/notes/robotics-hype</link>
+    <guid>https://robinpnalex.github.io/notes/robotics-hype</guid>
+    <description><![CDATA[  online exploration no imitation learning, more exploration insteasd of us harcoding how the robots should move based on rewaards just make the robot write everything from scratch itself . ]]></description>
+    <pubDate>Wed, 23 Dec 2026 14:43:11 GMT</pubDate>
+  </item><item>
+    <title>Zero-shot CT Super-Resolution using Diffusion-based 2D Projection Priors and Signed 3D Gaussians</title>
+    <link>https://robinpnalex.github.io/notes/zero-shot-ct-super-resolution-using-diffusion-based-2d-projection-priors-and-signed-3d-gaussians</link>
+    <guid>https://robinpnalex.github.io/notes/zero-shot-ct-super-resolution-using-diffusion-based-2d-projection-priors-and-signed-3d-gaussians</guid>
+    <description><![CDATA[ arxiv.org/abs/2508.15151 whne you take ct scans, aquiring high res ct scan - risky - more raidaitaion taking low res ct ascans and doing stuff to make it equivalent to high res ct scan for safety background: NERF - 3d representations are two forms equations/functions point clouds/entities NERF at ev... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 14:41:26 GMT</pubDate>
+  </item><item>
+    <title>Diffusion Policy - Visuomotor Policy Learning via Action Diffusion</title>
+    <link>https://robinpnalex.github.io/notes/diffusion-policy-visuomotor-policy-learning-via-action-diffusion</link>
+    <guid>https://robinpnalex.github.io/notes/diffusion-policy-visuomotor-policy-learning-via-action-diffusion</guid>
+    <description><![CDATA[ arxiv.org/abs/2303.04137 action score function - vision as input gives out actions action diffusion conditional denoising diffusion action distribution score - optimize - get action closer to action performed during training multimodal action distributions suitable for high dimmesnional actions spac... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 14:40:39 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
